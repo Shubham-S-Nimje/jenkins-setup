@@ -28,6 +28,7 @@ GitHub --(webhook, port 8080)--> [ Jenkins Master ]  (ap-south-1, m7i-flex.large
 | 07 | [07-pipeline-jenkinsfile.md](07-pipeline-jenkinsfile.md) | Pipeline job, Jenkinsfile, multi-node stages |
 | 08 | [08-troubleshooting-and-cost.md](08-troubleshooting-and-cost.md) | Common errors, backup, security, AWS cost control |
 | 09 | [09-jenkins-sudo-access.md](09-jenkins-sudo-access.md) | Give the `jenkins` user sudo access safely (visudo, sudoers.d, NOPASSWD) |
+| 10 | [10-task-worker-node-private-repo.md](10-task-worker-node-private-repo.md) | **Task:** register worker `jenkins-node-1`, run a job on it that clones a **private** repo with the Git plugin |
 
 ## ⚡ Quick Install (Amazon Linux 2023, LTS)
 
