@@ -62,4 +62,4 @@ Plugins: Manage Jenkins → Plugins → Updates.
 - Billing → **Budgets** → create a $5 budget alert
 - Project completely finished → **Terminate** instances, delete EBS volumes/snapshots, release EIPs
 
-⬅️ [Lecture 07](07-pipeline-jenkinsfile.md) | 🏠 [README](README.md)
+⬅️ [Lecture 07](07-pipeline-jenkinsfile.md) | ➡️ [Lecture 09 – sudo access](09-jenkins-sudo-access.md)
