@@ -122,4 +122,4 @@ sudo gpasswd -d jenkins wheel      # only if you added the group
 - [ ] `/etc/sudoers.d/jenkins` created with `visudo`, `visudo -c` passes
 - [ ] `sudo-test` job prints `root` from `sudo -n whoami`
 
-⬅️ [Lecture 08](08-troubleshooting-and-cost.md) | 🏠 [README](README.md)
+⬅️ [Lecture 08](08-troubleshooting-and-cost.md) | ➡️ [Lecture 10 – Task: worker node + private repo](10-task-worker-node-private-repo.md)
