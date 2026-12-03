@@ -27,6 +27,7 @@ GitHub --(webhook, port 8080)--> [ Jenkins Master ]  (ap-south-1, m7i-flex.large
 | 06 | [06-git-with-plugin-webhook.md](06-git-with-plugin-webhook.md) | Git plugin + GitHub webhook (auto build on push) |
 | 07 | [07-pipeline-jenkinsfile.md](07-pipeline-jenkinsfile.md) | Pipeline job, Jenkinsfile, multi-node stages |
 | 08 | [08-troubleshooting-and-cost.md](08-troubleshooting-and-cost.md) | Common errors, backup, security, AWS cost control |
+| 09 | [09-jenkins-sudo-access.md](09-jenkins-sudo-access.md) | Give the `jenkins` user sudo access safely (visudo, sudoers.d, NOPASSWD) |
 
 ## ⚡ Quick Install (Amazon Linux 2023, LTS)
 
